@@ -6,23 +6,39 @@ The main objective is to reduce manual Excel analysis and make operational data 
 
 Objectives
 •	Simplify route-wise utilization analysis.
+
 •	Provide date-wise utilization information.
+
 •	Reduce manual data searching in Excel.
+
 •	Display important metrics through an interactive dashboard.
+
 •	Support faster and more informed operational decisions.
+
 
 Technologies & Software Used
 Technology	Purpose
+
 Python	Backend programming
+
 Flask	Web application framework
+
 Pandas	Excel data processing and analysis
+
 OpenPyXL	Reading Excel files
+
 HTML5	Webpage structure
+
 CSS3	Dashboard styling and layout
+
 JavaScript	Dynamic functionality and API integration
+
 Excel	Source dataset
+
 Visual Studio Code	Development environment
+
 Git & GitHub	Version control and code management
+
 
 Methodology & Methods Used
 1. Data Collection
