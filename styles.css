@@ -1,0 +1,872 @@
+
+/* =================================
+   GLOBAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f6;
+    color: #172a24;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    width: 243px;
+    min-height: 100vh;
+    background: #eff4f0;
+    border-right: 1px solid #e3eae5;
+    padding: 22px 12px;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px;
+    margin-bottom: 44px;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #21634c;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.brand h2 {
+    font-size: 18px;
+}
+
+.brand p {
+    font-size: 11px;
+    color: #85918a;
+    margin-top: 4px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    padding: 13px 15px;
+    text-decoration: none;
+    color: #697a71;
+    border-radius: 11px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    font-size: 14px;
+}
+
+.nav-link span {
+    font-size: 18px;
+}
+
+.nav-link.active {
+    background: #dcefe4;
+    color: #21634c;
+    font-weight: bold;
+}
+
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    height: 65px;
+    background: #ffffff;
+    border-bottom: 1px solid #e8ede9;
+    padding: 0 42px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.breadcrumb {
+    font-size: 12px;
+    color: #929b95;
+}
+
+.breadcrumb span {
+    margin: 0 12px;
+}
+
+.breadcrumb strong {
+    color: #263a31;
+}
+
+.top-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    color: #526d5f;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #43b77b;
+    border-radius: 50%;
+}
+
+.profile {
+    margin-left: 20px;
+    background: #f3c4ad;
+    color: #784b37;
+    padding: 11px;
+    border-radius: 50%;
+    font-size: 11px;
+}
+
+
+/* =================================
+   DASHBOARD CONTENT
+================================= */
+
+.content {
+    max-width: 1180px;
+    margin: auto;
+    padding: 48px 42px;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #718d7d;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.page-heading h1 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #829087;
+}
+
+.latest-card {
+    background: white;
+    border: 1px solid #e6ece7;
+    border-radius: 14px;
+    padding: 15px 20px;
+    min-width: 175px;
+}
+
+.latest-card span {
+    display: block;
+    color: #929c95;
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.latest-card strong {
+    font-size: 13px;
+}
+
+
+/* =================================
+   SEARCH PANEL
+================================= */
+
+.search-panel {
+    background: #205f49;
+    color: white;
+    padding: 26px;
+    border-radius: 18px;
+    box-shadow: 0 14px 25px rgba(30, 80, 60, 0.10);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.step-number {
+    background: #398568;
+    padding: 10px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.panel-heading h2 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.panel-heading p {
+    font-size: 12px;
+    color: #c0d8cc;
+}
+
+.search-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 180px;
+    gap: 14px;
+    align-items: end;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+.form-group small {
+    color: #9ac6b1;
+    font-size: 9px;
+    margin-left: 7px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 42px;
+    border: none;
+    outline: none;
+    border-radius: 9px;
+    padding: 0 13px;
+    background: white;
+    font-size: 13px;
+    color: #263a31;
+}
+
+.search-button {
+    height: 42px;
+    border: none;
+    border-radius: 9px;
+    background: #f3945e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-button:hover {
+    background: #e9824c;
+}
+
+.search-button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.search-button span {
+    font-size: 20px;
+}
+
+.helper-text {
+    font-size: 11px;
+    color: #b4d5c4;
+    margin-top: 17px;
+}
+
+#lookupMessage {
+    font-size: 11px;
+    margin-top: 8px;
+    color: #bce6ce;
+}
+
+
+/* =================================
+   RESULTS SECTION
+================================= */
+
+.results-section {
+    margin-top: 44px;
+}
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.results-heading .eyebrow {
+    margin-bottom: 9px;
+}
+
+.results-heading .eyebrow span {
+    color: #21634c;
+}
+
+.results-heading h2 {
+    font-size: 24px;
+    letter-spacing: -0.8px;
+}
+
+
+
+
+/* =================================
+   STAT CARDS
+================================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr 0.9fr;
+    gap: 17px;
+    margin-bottom: 18px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e6ece8;
+    border-radius: 17px;
+    padding: 22px;
+    min-height: 180px;
+}
+
+.selected-card {
+    background: #e4f6eb;
+    border-color: #d2eddd;
+}
+
+.stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #71857a;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.stat-icon {
+    background: #f1f5f2;
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #71877a;
+}
+
+.selected-card .stat-icon {
+    background: #d1efdd;
+}
+
+.stat-card h2 {
+    font-size: 36px;
+    letter-spacing: -1.5px;
+    color: #182e25;
+    white-space: nowrap;
+}
+
+.stat-card h2 small {
+    font-size: 15px;
+    margin-left: 3px;
+    font-weight: normal;
+}
+
+.stat-card h2 .unit {
+    font-size: 11px;
+}
+
+.stat-card > p {
+    color: #94a098;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+.progress-bar {
+    height: 4px;
+    background: #cce8d7;
+    border-radius: 10px;
+    margin-top: 17px;
+    overflow: hidden;
+}
+
+.progress-bar div {
+    height: 100%;
+    background: #35a878;
+    border-radius: 10px;
+}
+
+.card-note {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #95a198;
+    font-size: 10px;
+    margin-top: 22px;
+}
+
+
+
+
+
+
+/* =================================
+   CHART AND PROFILE LAYOUT
+================================= */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+    align-items: stretch;
+}
+
+
+/* =================================
+   SEVEN DAY CHART
+================================= */
+
+.chart-card {
+    background: white;
+    border: 1px solid #e6ece8;
+    border-radius: 17px;
+    padding: 24px 22px;
+    min-width: 0;
+}
+
+.chart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.chart-heading .eyebrow {
+    margin-bottom: 9px;
+}
+
+.chart-heading h3 {
+    font-size: 19px;
+    letter-spacing: -0.5px;
+}
+
+.chart-legend {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 10px;
+    color: #849189;
+}
+
+.chart-legend span {
+    width: 8px;
+    height: 8px;
+    background: #f19a69;
+    border-radius: 2px;
+}
+
+
+/* Chart area */
+
+.chart-area {
+    height: 205px;
+    display: flex;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.y-axis {
+    width: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    color: #a0aaa3;
+    font-size: 10px;
+    text-align: right;
+}
+
+.chart-content {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    position: relative;
+}
+
+.chart-grid-lines {
+    position: absolute;
+    inset: 0 0 22px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.chart-grid-lines span {
+    width: 100%;
+    height: 1px;
+    background: #edf1ee;
+}
+
+
+/* Dynamic bars */
+
+.bars {
+    position: absolute;
+    inset: 0 0 22px 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    z-index: 2;
+}
+
+.bar-column {
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.bar {
+    width: 65%;
+    max-width: 38px;
+    min-height: 3px;
+    background: linear-gradient(
+        180deg,
+        #f6a47b,
+        #ef9366
+    );
+    border-radius: 6px 6px 0 0;
+    position: relative;
+    transition: height 0.3s ease;
+}
+
+.bar.active-bar {
+    background: #2c9b70;
+}
+
+.bar-column > span {
+    position: absolute;
+    bottom: -22px;
+    font-size: 9px;
+    color: #9aa49d;
+    white-space: nowrap;
+}
+
+.active-bar small {
+    position: absolute;
+    top: -21px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 9px;
+    color: #476456;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+/* Chart footer */
+
+.chart-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 24px;
+    padding-top: 3px;
+}
+
+.chart-footer div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.chart-footer strong {
+    color: #43836b;
+    font-size: 13px;
+}
+
+.chart-footer span {
+    font-size: 10px;
+    color: #a0aaa3;
+}
+
+
+/* =================================
+   ROUTE PROFILE
+================================= */
+
+.profile-card {
+    background: white;
+    border: 1px solid #e6ece8;
+    border-radius: 17px;
+    padding: 24px 22px;
+    min-width: 0;
+}
+
+.profile-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 23px;
+}
+
+.profile-heading .eyebrow {
+    margin-bottom: 9px;
+}
+
+.profile-heading h3 {
+    font-size: 19px;
+}
+
+.active-badge {
+    background: #e5f5eb;
+    color: #428b67;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+/* Profile details */
+
+.profile-details {
+    border-top: 1px solid #edf0ed;
+}
+
+.profile-details > div {
+    min-height: 43px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.profile-details span {
+    color: #9aa49d;
+    font-size: 11px;
+}
+
+.profile-details strong {
+    color: #263a31;
+    font-size: 11px;
+    text-align: right;
+}
+
+
+/* OPC and DPC */
+
+.opc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.opc-grid > div {
+    background: #f3f6f3;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.opc-grid span {
+    display: block;
+    color: #98a29b;
+    font-size: 10px;
+    margin-bottom: 7px;
+}
+
+.opc-grid strong {
+    font-size: 13px;
+    color: #263a31;
+}
+
+
+/* Dataset link */
+
+.dataset-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 23px;
+    color: #39765d;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.dataset-link span {
+    font-size: 18px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .content {
+        padding: 35px 25px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .selected-card {
+        grid-column: span 2;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .content {
+        padding: 30px 22px;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-button {
+        grid-column: span 2;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .sidebar {
+        width: 70px;
+        padding: 15px 8px;
+    }
+
+    .brand {
+        padding: 0;
+    }
+
+    .brand > div:last-child,
+    .nav-link:not(.active) {
+        display: none;
+    }
+
+    .nav-link {
+        font-size: 0;
+        justify-content: center;
+    }
+
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .content {
+        padding: 25px 15px;
+    }
+
+    .page-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr;
+    }
+
+    .search-button {
+        grid-column: auto;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .selected-card {
+        grid-column: auto;
+    }
+
+    .stat-card {
+        min-height: 160px;
+    }
+
+    .chart-card,
+    .profile-card {
+        padding: 18px 14px;
+    }
+
+    .chart-heading h3 {
+        font-size: 16px;
+    }
+
+    .chart-legend {
+        font-size: 9px;
+    }
+
+    .results-heading h2 {
+        font-size: 21px;
+    }
+
+}
