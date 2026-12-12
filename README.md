@@ -74,13 +74,17 @@ RouteLens/
 
 Installation & Setup
 Step 1: Clone the Repository
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/17sohan/RouteLens.git
+
 Step 2: Open the Project Folder
 cd RouteLens
+
 Step 3: Install Dependencies
 pip install -r requirements.txt
+
 Step 4: Run the Application
 python app.py
+
 Step 5: Open in Browser
 Open the following URL:
 http://127.0.0.1:5000/
