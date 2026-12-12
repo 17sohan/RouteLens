@@ -51,12 +51,19 @@ Key Features
 
 GUI Design Approach
 The dashboard is designed with a clean and professional interface to improve usability and readability.
+
 Design considerations include:
+
 •	Simple and organized navigation.
+
 •	Clear KPI cards for important metrics.
+
 •	Easy-to-use route and date search filters.
+
 •	Graphical representation of utilization trends.
+
 •	Consistent colors, typography, and spacing.
+
 •	User-friendly dashboard layout.
 
 
@@ -73,16 +80,20 @@ RouteLens/
     └── route_data.xlsx
 
 Installation & Setup
-Step 1: Clone the Repository-
+Step 1: Clone the Repository
+
 git clone https://github.com/17sohan/RouteLens.git
 
-Step 2: Open the Project Folder-
+Step 2: Open the Project Folder
+
 cd RouteLens
 
-Step 3: Install Dependencies-
+Step 3: Install Dependencies
+
 pip install -r requirements.txt
 
-Step 4: Run the Application-
+Step 4: Run the Application
+
 python app.py
 
 Step 5: Open in Browser
@@ -91,9 +102,13 @@ http://127.0.0.1:5000/
 
 Business Benefits
 •	Reduces manual effort in Excel-based analysis.
+
 •	Makes route utilization information easier to access.
+
 •	Improves visibility of date-wise utilization trends.
+
 •	Helps users understand operational performance.
+
 •	Provides a centralized dashboard for route-related information.
 
 
