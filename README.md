@@ -73,16 +73,16 @@ RouteLens/
     └── route_data.xlsx
 
 Installation & Setup
-Step 1: Clone the Repository
+Step 1: Clone the Repository-
 git clone https://github.com/17sohan/RouteLens.git
 
-Step 2: Open the Project Folder
+Step 2: Open the Project Folder-
 cd RouteLens
 
-Step 3: Install Dependencies
+Step 3: Install Dependencies-
 pip install -r requirements.txt
 
-Step 4: Run the Application
+Step 4: Run the Application-
 python app.py
 
 Step 5: Open in Browser
