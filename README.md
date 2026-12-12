@@ -1,8 +1,13 @@
 RouteLens – Route Utilization Dashboard
+
 Project Overview
+
 RouteLens is a web-based Route Utilization Dashboard developed to simplify route-wise and date-wise utilization analysis using Excel data.
+
 The application allows users to search for a specific route, select a date, view utilization metrics, analyze utilization trends through graphical visualizations, and access route-related information.
+
 The main objective is to reduce manual Excel analysis and make operational data easier to understand.
+
 
 Objectives
 •	Simplify route-wise utilization analysis.
@@ -65,6 +70,7 @@ Key Features
 •	Excel dataset download.
 •	Interactive dashboard interface.
 
+
 GUI Design Approach
 The dashboard is designed with a clean and professional interface to improve usability and readability.
 
@@ -115,6 +121,7 @@ python app.py
 Step 5: Open in Browser
 Open the following URL:
 http://127.0.0.1:5000/
+
 
 Business Benefits
 •	Reduces manual effort in Excel-based analysis.
